@@ -21,6 +21,13 @@ I create and develop **MorningStar AI**, an ongoing research and tool-building p
 - **Public website repository:** [morningstarkalis/morningstar-ai-official-site](https://github.com/morningstarkalis/morningstar-ai-official-site)
 - **Research direction:** First principles, creative concepts, logical consistency, and verifiable evaluation.
 
+## Free MorningStar Skill
+
+- **Published public edition:** [MorningStar Skill v3.1.0](https://morningstar-skill-v3-1.pages.dev/v3.1.0/)
+- **Historical license:** CC BY 4.0, under the notice shipped with v3.1.0.
+- **Authorship and license register:** [Author-originated work & Creative Commons attribution](https://morningstar-ai-official-site.morningstarkalis.workers.dev/authors-and-cc.html)
+- **Current candidate status:** v3.1.2 RC8/RC9 are not public stable downloads. Their source-specific licenses remain separately identified; no blanket rights clearance is claimed.
+
 ## Music
 
 ### Fast Lane Taiwan
