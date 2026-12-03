@@ -2,7 +2,7 @@
 
 **MorningStar AI Founder & Originator · MorningStar Theory Originator · MorningStar Skill Initiator**
 
-[官方網站 Official Website](https://morningstar-ai-official-site.morningstarkalis.workers.dev/) · [完整創作者介紹 Full Creator Profile](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/feature/two-product-lines-public-nc/CREATOR_PROFILE.md) · [音樂作品 Music](https://goto.ss/a/fast-lane-taiwan)
+[官方網站 Official Website](https://morningstar-ai-official-site.morningstarkalis.workers.dev/) · [完整創作者介紹 Full Creator Profile](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/feature/creator-profile-2026-12-03/CREATOR_PROFILE.md) · [音樂作品 Music](https://goto.ss/a/fast-lane-taiwan)
 
 ---
 
@@ -108,7 +108,7 @@ MorningStar AI 的長期方向，是從理論與 Skill 進一步探索獨立 AI 
 ## 官方連結｜Connect
 
 - **Official Website:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
-- **Full Creator Profile:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/feature/two-product-lines-public-nc/CREATOR_PROFILE.md
+- **Full Creator Profile:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/feature/creator-profile-2026-12-03/CREATOR_PROFILE.md
 - **Website Repository:** https://github.com/morningstarkalis/morningstar-ai-official-site
 - **GitHub:** https://github.com/morningstarkalis
 - **Music:** https://goto.ss/a/fast-lane-taiwan
