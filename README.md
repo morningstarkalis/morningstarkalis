@@ -2,7 +2,7 @@
 
 **MorningStar AI Founder & Originator · MorningStar Theory Originator · MorningStar Skill Initiator**
 
-[官方網站 Official Website](https://morningstar-ai-official-site.morningstarkalis.workers.dev/) · [完整創作者介紹 Full Creator Profile](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/feature/creator-profile-2026-12-03/CREATOR_PROFILE.md) · [音樂作品 Music](https://goto.ss/a/fast-lane-taiwan)
+[MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/) · [創辦人官方介紹](https://morningstar-ai-official-site.morningstarkalis.workers.dev/creator.html) · [官方網站 GitHub](https://github.com/morningstarkalis/morningstar-ai-official-site)
 
 ---
 
@@ -10,15 +10,13 @@
 
 我是陳晨星（MorningStarKaLis），MorningStar 晨星理論的原創提出者、MorningStar Skill 的發起人，以及 MorningStar AI 專案的創作者。
 
-我國中肄業，未取得國中畢業證書，也沒有接受傳統高等教育體系的完整訓練。我以獨立思考、生活觀察與對問題本質的持續追問為起點，逐步建立 MorningStar 的思想體系。
+我以獨立思考、生活觀察與對問題本質的持續追問為起點，逐步建立 MorningStar 的思想體系。在專案發展過程中，我主導思想方向、問題定義、理論架構、重要決策與版本修正，並運用 AI 和數位工具協助資料整理、文件編修、測試及部分技術實作。我不隱藏工具協作，也不把未經驗證的成果包裝為已證明的結果。
 
-我自述具有與生俱來的洞察力，習慣追問概念定義、初始條件與推論前提，並將想法轉化為可檢查的概念與工作流程。對我而言，洞察是創造的起點，不是免除證據與驗證的特權。
-
-在 MorningStar 的發展過程中，我以個人為核心主導思想方向、問題定義、理論架構、重要決策與版本修正，並運用 AI 和數位工具協助資料整理、文件編修、測試及部分技術實作。我不把工具協作隱藏，也不把未經驗證的成果包裝為已證明的結果。
-
-I am Chen Chenxing (MorningStarKaLis), the originator of MorningStar Theory, the initiator of MorningStar Skill, and the creator behind the MorningStar AI project. My work explores first principles, the origins of knowledge, creation and learning, logical consistency, and evidence-based verification. I lead the project's intellectual direction and major decisions while using AI and digital tools transparently to assist with research organization, documentation, testing, and parts of implementation.
+I am Chen Chenxing (MorningStarKaLis), the originator of MorningStar Theory, the initiator of MorningStar Skill, and the creator behind the MorningStar AI project. I lead the project's intellectual direction and major decisions while using AI and digital tools transparently to assist with research organization, documentation, testing, and parts of implementation.
 
 ## MorningStar 的核心命題｜Central Thesis
+
+> **現實先於理論，存在先於描述。**
 
 > **知識的根源來於意識中的先行創造概念，無關學習。**
 
@@ -26,52 +24,48 @@ I am Chen Chenxing (MorningStarKaLis), the originator of MorningStar Theory, the
 
 **Creation precedes learning. Learning depends on creation.**
 
-這不是否定教育或知識傳承，而是重新檢視創造與學習之間的依存關係。
+這些是 MorningStar 的核心思想命題與研究起點，不代表每一項延伸主張都已獲得學術共識或獨立實證證明；具體事實仍須依證據檢驗。
 
 ## MorningStar Theory｜晨星理論
 
 MorningStar 持續探索的主題包括：
 
-- 潛意識與意識之間的關係。
+- 意識、潛意識與概念形成。
 - 定義、概念與自由的邊界。
-- 出生與環境等初始條件及其限制。
-- 創造與學習之間的非對稱依存關係。
+- 出生、環境等初始條件及其限制。
+- 創造與學習之間的依存關係。
 - 現象／本源與語言、數學、物理、統計及 AI 表徵工具的關係。
-- 道德原則與法律正當性之間的關係。
+- 道德原則與法律正當性。
 
-這些是 MorningStar 的思想框架與探索方向，不代表每一項命題都已獲得學術共識或獨立實證證明；具體事實仍須依證據檢驗。
+這些內容是思想框架與探索方向；具體事實、實證研究及法律描述仍須依可核對來源判斷。
 
 ## MorningStar Skill｜AI 推理工作流
 
-我創造 MorningStar Skill，是希望將第一性原理思考方法轉化為 AI 可以遵循、檢查與評估的推理流程。
+MorningStar Skill 將第一性原理思考方法整理為 AI 可使用的結構化推理流程，重視問題定義、隱含前提、初始條件、依賴關係、矛盾檢查、反例與證據校準。
 
-現行 v3.1.2 工作流程有 11 個步驟：
+目前公開版本與候選版分別管理：
 
-1. 界定問題並剝離表象。
-2. 檢驗定義與語義邊界。
-3. 盤點初始條件與載體限制。
-4. 分析個體利益、比較與合作機制。
-5. 執行元認知與自我矛盾檢查。
-6. 診斷制度結構與誘因。
-7. 檢查技術放大與注意力工程。
-8. 分析衝突、道德、法律與正當性。
-9. 檢驗創造與學習的先後關係。
-10. 區分本源與語言、數理表徵。
-11. 整合證據、否證、校準並輸出。
+- **v3.1.0：** 歷史公開下載版本，提供單一 `SKILL.md` 檔，依該版本發布時隨附的 CC BY 4.0 授權與 NOTICE 使用。
+- **Free Edition 0.1.0-rc.1：** Public Candidate（公開候選版），不是 Stable。創作者確認真實平台安裝與行為驗收已完成；Benchmark 對帳、第三方裁決及權利範圍等 Stable 關卡仍有待完成。
+- **v3.1.2 RC8：** 候選／HOLD，並非 Stable，未提供正式公開下載；整包權利範圍尚未完全清查。
 
-遵循工作流程不代表答案必然正確；輸出品質仍須透過獨立測試、反例與證據進行驗證。各候選版本與正式版本的狀態，依各自發布公告及授權記錄為準。
+候選版不等於正式穩定版。遵循推理流程也不保證輸出必然正確；品質仍須透過獨立測試、反例及證據檢驗。
 
 ## MorningStar AI｜長期技術方向
 
-MorningStar AI 的長期方向，是從理論與 Skill 進一步探索獨立 AI 模型產品。
-
-理論、Skill 與獨立模型具有不同的完成標準。獨立 AI 模型必須有自己的技術架構、工程實作及可重現的效能測試；不能僅以 Skill 的存在宣稱模型已經完成或具備未經驗證的效能。
+MorningStar AI 的長期方向，是從理論與 Skill 進一步探索獨立 AI 模型產品。理論、Skill 與獨立模型具有不同的完成標準；獨立 AI 模型必須有自己的技術架構、工程實作及可重現效能測試。目前不宣稱獨立 AI 模型已完成或已正式發布。
 
 ## 著作｜Book
 
 **《邏輯無間：晨星起源》**
 
-這本著作以 MorningStar 的第一性原理思想為核心，探索知識、意識、創造與人類思考的根本問題。
+作者：陳晨星（MorningStarKaLis）
+
+本書已於 Google Play 圖書上架販售。
+
+- [Google Play 圖書：商品頁與購買入口](https://play.google.com/store/books/details?id=auYxEgAAQBAJ)
+
+此書是獨立出版作品，不等於 MorningStar Skill 商業套件或獨立 AI 模型已上市。
 
 ## 獨立音樂｜Independent Music
 
@@ -88,27 +82,12 @@ MorningStar AI 的長期方向，是從理論與 Skill 進一步探索獨立 AI 
 - [JOOX](https://joox.com/album/e4cvJUxPnFs8845E80I0sQ==)
 - [Deezer](https://www.deezer.com/album/1148211061)
 - [TIDAL](https://tidal.com/browse/album/579594306)
-- [FLO](https://www.music-flo.com/detail/album/467397398/albuminfo)
-- [LINE MUSIC (Japan)](https://music.line.me/webapp/album/mb0000000005fd9f48)
-
-*Playback availability and regional access are controlled by each streaming platform.*
-
-## 創作者宣言｜Creator Statement
-
-**我不以學歷定義創造，也不以信念取代驗證。**
-
-我希望人類不只是繼承知識，也能持續追問知識從何而來；我希望 AI 不只是產生答案，也能檢查答案如何形成。
-
-我希望 MorningStar 最終能夠超越創作者個人，成為一套能被閱讀、檢驗、批評與持續修正的思想及技術體系。
-
-**I do not define creation by academic credentials, and I do not replace verification with belief.**
-
----
 
 ## 官方連結｜Connect
 
 - **Official Website:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
-- **Full Creator Profile:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/feature/creator-profile-2026-12-03/CREATOR_PROFILE.md
+- **Founder Profile:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/creator.html
 - **Website Repository:** https://github.com/morningstarkalis/morningstar-ai-official-site
-- **GitHub:** https://github.com/morningstarkalis
+- **GitHub Profile:** https://github.com/morningstarkalis
+- **Published ebook:** https://play.google.com/store/books/details?id=auYxEgAAQBAJ
 - **Music:** https://goto.ss/a/fast-lane-taiwan
