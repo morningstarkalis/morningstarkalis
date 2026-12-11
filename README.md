@@ -85,9 +85,12 @@ MorningStar AI 的長期方向，是從理論與 Skill 進一步探索獨立 AI 
 
 ## 著作｜Book
 
-**《邏輯無間：晨星起源》**
+**《邏輯無間：晨星起源》 — 陳晨星（MorningStarKaLis）**
 
-這本著作以 MorningStar 的第一性原理思想為核心，探索知識、意識、創造與人類思考的根本問題。
+這本著作以 MorningStar 的第一性原理思想為核心，探索知識、意識、創造與人類思考的根本問題。Google Play Books Publisher Center 於 **2026-12-11** 唯讀核對，後台狀態顯示 **Live on Google Play**，書籍清單最後更新日為 **2026-12-06**。該日期是後台清單更新日期，不是原始出版日期或新版發行日。商品頁既有資訊標示為電子書、2026 年 12 月出版、21 頁；本次後台檢視未取得定價與銷售地區明細。
+
+- [Google Play Books 商品頁](https://play.google.com/store/books/details?id=auYxEgAAQBAJ)
+- [出版狀態核對紀錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/BOOK-PUBLICATION-STATUS.md)
 
 ## 獨立音樂｜Independent Music
 
