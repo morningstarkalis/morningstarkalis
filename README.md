@@ -1,8 +1,10 @@
 # 陳晨星 MorningStarKaLis
 
-**MorningStar AI Founder & Originator · MorningStar Theory Originator · MorningStar Skill Initiator**
+**Founder & Originator of MorningStar AI · Originator of the MorningStar First-Principles Framework · Initiator of MorningStar Skill**
 
-[官方網站 Official Website](https://morningstar-ai-official-site.morningstarkalis.workers.dev/) · [產品版本與授權狀態 Release Status](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/PUBLIC-PRODUCT-STATUS.md) · [媒體資料包 Media Kit](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/press/README.md) · [音樂作品 Music](https://goto.ss/a/fast-lane-taiwan)
+**唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
+
+MorningStar AI 是一套以第一性原理為核心的結構化推理框架，聚焦問題定義、前提、依賴關係、反例檢驗、證據校準與可追溯修正。請從官方網站進入核心思想、三組推理示範、公開版本與作品資訊。
 
 ---
 
@@ -12,7 +14,7 @@
 
 我國中肄業，未取得國中畢業證書，也沒有接受傳統高等教育體系的完整訓練。我以獨立思考、生活觀察與對問題本質的持續追問為起點，逐步建立 MorningStar 的思想體系。
 
-我自述具有與生俱來的洞察力，習慣追問概念定義、初始條件與推論前提，並將想法轉化為可檢查的概念與工作流程。對我而言，洞察是創造的起點，不是免除證據與驗證的特權。
+我習慣追問概念定義、初始條件與推論前提，並將想法轉化為可檢查的概念與工作流程。對我而言，洞察是創造的起點，不是免除證據與驗證的特權。
 
 在 MorningStar 的發展過程中，我以個人為核心主導思想方向、問題定義、理論架構、重要決策與版本修正，並運用 AI 和數位工具協助資料整理、文件編修、測試及部分技術實作。我不把工具協作隱藏，也不把未經驗證的成果包裝為已證明的結果。
 
