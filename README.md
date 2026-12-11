@@ -2,7 +2,7 @@
 
 **MorningStar AI Founder & Originator · MorningStar Theory Originator · MorningStar Skill Initiator**
 
-[官方網站 Official Website](https://morningstar-ai-official-site.morningstarkalis.workers.dev/) · [完整創作者介紹 Full Creator Profile](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/feature/creator-profile-2026-12-03/CREATOR_PROFILE.md) · [音樂作品 Music](https://goto.ss/a/fast-lane-taiwan)
+[官方網站 Official Website](https://morningstar-ai-official-site.morningstarkalis.workers.dev/) · [產品版本與授權狀態 Release Status](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/PUBLIC-PRODUCT-STATUS.md) · [媒體資料包 Media Kit](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/press/README.md) · [音樂作品 Music](https://goto.ss/a/fast-lane-taiwan)
 
 ---
 
@@ -41,11 +41,27 @@ MorningStar 持續探索的主題包括：
 
 這些是 MorningStar 的思想框架與探索方向，不代表每一項命題都已獲得學術共識或獨立實證證明；具體事實仍須依證據檢驗。
 
+## MorningStar Skill｜版本與發布狀態（2026-12-11）
+
+| 版本／產品 | 對外狀態 | 授權與功能邊界 |
+|---|---|---|
+| **v3.1.0** | 歷史公開版；單一 `SKILL.md` | 僅依該歷史版本原始 CC BY 4.0 通知使用；不延伸至後續候選版或其他作品。 |
+| **Free Edition 0.1.0-rc.1** | **Public Candidate／Not Stable**；可下載供外部試用與評估 | 創作者確認真實平台安裝與行為驗收已完成；正式 120 份 Benchmark 未完成、MSB-007 待第三評估者裁決、Gemini B 摘要分數待對帳；權利狀態 Conditional Clearance，非整包完整清權。須依 ZIP 內 LICENSE／NOTICE 及 AC-01 獨立通知處理。 |
+| **v3.1.2 RC8** | 審查中的候選版；沒有核准的正式公開下載 | 18 個封裝項目中 14 個混合表達／來源／權利範圍待確認、2 個技術／工具中繼資料、2 個 AC-01 獨立授權繼承檔；尚非 Stable，亦非整包清權。 |
+| **v3.1.2 RC9** | 獨立候選紀錄；未核准發布 | 19/19 檔案權利紀錄為 `pending_review`；沒有 Stable 核准或正式公開下載授權。 |
+| **Commercial Suite** | 規劃中；尚未開放購買或公開下載 | 商業授權預設停用，正式產品規格、權利審查及條款尚未完成。 |
+
+**重要界線：** MorningStar AI 目前定位為第一性原理結構化推理框架，不是已完成獨立訓練的基礎模型。Skill 是可供相容 AI 平台採用的工作流程，不保證零錯誤、絕對正確或特定成功率。SHA-256／ZIP 完整性檢查不等於作者歸屬、完整權利清理、資安審計或 Stable 核准。
+
+- [公開產品與版本狀態總表](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/PUBLIC-PRODUCT-STATUS.md)
+- [RC1 Public Candidate 正式決議](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-CANDIDATE-DECISION.md)
+- [RC1 公開證據登錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-EVIDENCE-REGISTER.md)
+
 ## MorningStar Skill｜AI 推理工作流
 
 我創造 MorningStar Skill，是希望將第一性原理思考方法轉化為 AI 可以遵循、檢查與評估的推理流程。
 
-現行 v3.1.2 工作流程有 11 個步驟：
+v3.1.2 RC8 候選工作流程規格包含 11 個步驟。這是候選版的工作流程描述，不代表 RC8 已成為 Stable 或已核准公開下載。
 
 1. 界定問題並剝離表象。
 2. 檢驗定義與語義邊界。
@@ -108,7 +124,8 @@ MorningStar AI 的長期方向，是從理論與 Skill 進一步探索獨立 AI 
 ## 官方連結｜Connect
 
 - **Official Website:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
-- **Full Creator Profile:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/feature/creator-profile-2026-12-03/CREATOR_PROFILE.md
+- **Product & License Status:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/PUBLIC-PRODUCT-STATUS.md
+- **Media Kit:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/press/README.md
 - **Website Repository:** https://github.com/morningstarkalis/morningstar-ai-official-site
 - **GitHub:** https://github.com/morningstarkalis
 - **Music:** https://goto.ss/a/fast-lane-taiwan
