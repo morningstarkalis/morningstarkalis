@@ -4,6 +4,8 @@
 
 **唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
 
+**聯絡方式 / Contact:** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com) · [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
+
 MorningStar AI 是一套以第一性原理為核心的結構化推理框架，聚焦問題定義、前提、依賴關係、反例檢驗、證據校準與可追溯修正。請從官方網站進入核心思想、三組推理示範、公開版本與作品資訊。
 
 ---
