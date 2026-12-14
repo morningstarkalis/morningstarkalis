@@ -87,13 +87,23 @@ MorningStar AI 的長期方向，是從理論與 Skill 進一步探索獨立 AI 
 
 理論、Skill 與獨立模型具有不同的完成標準。獨立 AI 模型必須有自己的技術架構、工程實作及可重現的效能測試；不能僅以 Skill 的存在宣稱模型已經完成或具備未經驗證的效能。
 
-## 著作｜Book
+## 著作｜Published Books
 
-**《邏輯無間：晨星起源》 — 陳晨星（MorningStarKaLis）**
+### 《邏輯無間：晨星起源》
 
 這本著作以 MorningStar 的第一性原理思想為核心，探索知識、意識、創造與人類思考的根本問題。Google Play Books Publisher Center 於 **2026-12-11** 唯讀核對，後台狀態顯示 **Live on Google Play**，書籍清單最後更新日為 **2026-12-06**。該日期是後台清單更新日期，不是原始出版日期或新版發行日。商品頁既有資訊標示為電子書、2026 年 12 月出版、21 頁；本次後台檢視未取得定價與銷售地區明細。
 
 - [Google Play Books 商品頁](https://play.google.com/store/books/details?id=auYxEgAAQBAJ)
+- [出版狀態核對紀錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/BOOK-PUBLICATION-STATUS.md)
+
+### 《警民攜手APP:合法權利界線》
+
+以中華民國（臺灣）法律制度為主要範圍，說明警察職權的法律依據與限制、人民基本權利、警械使用、錄音錄影與證據保存，以及現場異議、訴願、行政訴訟與國家賠償等救濟制度。作者不預設警察或人民任何一方必然正確，而是主張以事實、法條、程序與證據檢視執法爭議。
+
+Google Play Books 公開商品頁於 **2026-12-14** 核對，頁面顯示電子書、2026 年 12 月出版、**92 頁**、**US$1.49**，並提供免費試讀。售價及供應情況依所在地商店頁為準。這是公開商品頁上架紀錄，不代表 Google 對作者、法律內容或專業資格作出認證或背書。
+
+- [Google Play Books 商品頁](https://play.google.com/store/books/details?id=RjI-EgAAQBAJ)
+- [官方網站出版作品區](https://morningstar-ai-official-site.morningstarkalis.workers.dev/#book)
 - [出版狀態核對紀錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/BOOK-PUBLICATION-STATUS.md)
 
 ## 獨立音樂｜Independent Music
