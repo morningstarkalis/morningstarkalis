@@ -4,6 +4,9 @@
 
 **唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
 
+> [!WARNING]
+> **2026-12-21｜Free Edition RC1 暫停下載**　請勿使用 RC1 驗證器的 `--install-root` 功能。它會先刪除既有的同名 Skill 目錄，自訂檔案可能遺失。[安全公告與研究結果](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
+
 **聯絡方式 / Contact:** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com) · [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
 
 MorningStar AI 是一套以第一性原理為核心的結構化推理框架，聚焦問題定義、前提、依賴關係、反例檢驗、證據校準與可追溯修正。請從官方網站進入核心思想、三組推理示範、公開版本與作品資訊。
@@ -47,10 +50,12 @@ MorningStar 持續探索的主題包括：
 
 ## MorningStar Skill｜版本與發布狀態（2026-12-11）
 
+RC1 Codex 研究已完成 120 份作答、240 筆 AI 評分及 27 筆 AI 裁決。60 組配對中，基準組平均 93.875 分，提供 Skill 組 95.250 分，平均差 +1.375 個百分點，中位差 0。提供 Skill 的 60 次作答中，13 次可確認作答前取得全文。原始協議符合性仍待驗證，無法據此確立因果效果或推論新版表現。
+
 | 版本／產品 | 對外狀態 | 授權與功能邊界 |
 |---|---|---|
 | **v3.1.0** | 歷史公開版；單一 `SKILL.md` | 僅依該歷史版本原始 CC BY 4.0 通知使用；不延伸至後續候選版或其他作品。 |
-| **Free Edition 0.1.0-rc.1** | **Public Candidate／Not Stable**；可下載供外部試用與評估 | 創作者確認真實平台安裝與行為驗收已完成；正式 120 份 Benchmark 未完成、MSB-007 待第三評估者裁決、Gemini B 摘要分數待對帳；權利狀態 Conditional Clearance，非整包完整清權。須依 ZIP 內 LICENSE／NOTICE 及 AC-01 獨立通知處理。 |
+| **Free Edition 0.1.0-rc.1** | **安全公告生效，暫停下載，非穩定版** | 早期 MSB-007 與 Gemini B 對帳分案保留。權利狀態 Conditional Clearance，仍以 LICENSE、NOTICE 與 AC-01 獨立通知為準。 |
 | **v3.1.2 RC8** | 審查中的候選版；沒有核准的正式公開下載 | 18 個封裝項目中 14 個混合表達／來源／權利範圍待確認、2 個技術／工具中繼資料、2 個 AC-01 獨立授權繼承檔；尚非 Stable，亦非整包清權。 |
 | **v3.1.2 RC9** | 獨立候選紀錄；未核准發布 | 19/19 檔案權利紀錄為 `pending_review`；沒有 Stable 核准或正式公開下載授權。 |
 | **Commercial Suite** | 規劃中；尚未開放購買或公開下載 | 商業授權預設停用，正式產品規格、權利審查及條款尚未完成。 |
@@ -58,8 +63,9 @@ MorningStar 持續探索的主題包括：
 **重要界線：** MorningStar AI 目前定位為第一性原理結構化推理框架，不是已完成獨立訓練的基礎模型。Skill 是可供相容 AI 平台採用的工作流程，不保證零錯誤、絕對正確或特定成功率。SHA-256／ZIP 完整性檢查不等於作者歸屬、完整權利清理、資安審計或 Stable 核准。
 
 - [公開產品與版本狀態總表](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/PUBLIC-PRODUCT-STATUS.md)
-- [RC1 Public Candidate 正式決議](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-CANDIDATE-DECISION.md)
-- [RC1 公開證據登錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-EVIDENCE-REGISTER.md)
+- [歷史決議（2026-12-02，RC1 下載已暫停）](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-CANDIDATE-DECISION.md)
+- [RC1 安全公告與 120 份配對研究明細](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
+- [RC1 早期公開證據登錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-EVIDENCE-REGISTER.md)
 
 ## MorningStar Skill｜AI 推理工作流
 
