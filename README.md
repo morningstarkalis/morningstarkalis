@@ -5,7 +5,7 @@
 **唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
 
 > [!WARNING]
-> **2026-12-21｜Free Edition RC1 暫停下載**　請勿使用 RC1 驗證器的 `--install-root` 功能。它會先刪除既有的同名 Skill 目錄，自訂檔案可能遺失。[安全公告與研究結果](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
+> **2026-12-21｜Free Edition RC1 暫停下載**　請勿使用 RC1 驗證器的 `--install-root` 功能。它會先刪除既有的同名 Skill 目錄，自訂檔案可能遺失。若已執行，請保留現況、檢查備份，勿重新安裝。[安全公告與研究結果](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
 
 **聯絡方式 / Contact:** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com) · [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
 
@@ -50,7 +50,7 @@ MorningStar 持續探索的主題包括：
 
 ## MorningStar Skill｜版本與發布狀態（2026-12-11）
 
-RC1 Codex 研究已完成 120 份作答、240 筆 AI 評分及 27 筆 AI 裁決。60 組配對中，基準組平均 93.875 分，提供 Skill 組 95.250 分，平均差 +1.375 個百分點，中位差 0。提供 Skill 的 60 次作答中，13 次可確認作答前取得全文。原始協議符合性仍待驗證，無法據此確立因果效果或推論新版表現。
+**2026-12-22 研究補充**　RC1 Codex 研究已完成 120 份作答、240 筆 AI 評分及 27 筆 AI 裁決。60 組配對中，基準組平均 93.875 分，提供 Skill 組 95.250 分，平均差 +1.375 個百分點，中位差 0。提供 Skill 的 60 次作答中，僅 13 次有作答前取得全文的紀錄，無法確認平台原生注入。排除 MSB-020 後，平均差降至 +0.307 個百分點（事後分析）。原始協議符合性尚未核實，無法確立獨立因果效果或推論新版表現。
 
 | 版本／產品 | 對外狀態 | 授權與功能邊界 |
 |---|---|---|
@@ -64,7 +64,7 @@ RC1 Codex 研究已完成 120 份作答、240 筆 AI 評分及 27 筆 AI 裁決�
 
 - [公開產品與版本狀態總表](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/PUBLIC-PRODUCT-STATUS.md)
 - [歷史決議（2026-12-02，RC1 下載已暫停）](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-CANDIDATE-DECISION.md)
-- [RC1 安全公告與 120 份配對研究明細](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
+- [RC1 安全公告與 120 份作答的配對研究與證據限制](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
 - [RC1 早期公開證據登錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-EVIDENCE-REGISTER.md)
 
 ## MorningStar Skill｜AI 推理工作流
