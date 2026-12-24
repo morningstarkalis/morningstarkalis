@@ -1,6 +1,18 @@
-# 陳晨星 MorningStarKaLis
+# 陳晨星｜MorningStarKaLis · Taiwan KaLis
 
-**Founder & Originator of MorningStar AI · Originator of the MorningStar First-Principles Framework · Initiator of MorningStar Skill**
+我是陳晨星。我用第一性原理追問習以為常的事，把問題寫成書、做成 MorningStar AI 的推理工具，也用 **Taiwan KaLis** 這個名字把它們唱出來。
+
+## [▶ 《人性的病態》官方音樂 MV](https://www.youtube.com/watch?v=lYwv76k7x_M)
+
+**「到底是誰教你把服從叫作希望？」**
+
+[![點擊播放 Taiwan KaLis《人性的病態》官方音樂 MV](https://i.ytimg.com/vi/lYwv76k7x_M/hqdefault.jpg)](https://www.youtube.com/watch?v=lYwv76k7x_M)
+
+**[觀看正式 MV · 03:27](https://www.youtube.com/watch?v=lYwv76k7x_M)**　·　[觀看歌詞影片](https://www.youtube.com/watch?v=L_YF2zRfZLc)　·　[Taiwan KaLis 藝人官網](https://kalistw-f2xw7qla.manus.space/)
+
+## MorningStar AI
+
+AI 引用了一篇文章，原文真的支持它的結論嗎？我用 MorningStar AI 把這個問題拆成可以逐步檢查的推理流程。[先看三個推理示範](https://morningstar-ai-official-site.morningstarkalis.workers.dev/reports/morningstar-three-before-after-examples.html)
 
 **唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
 
@@ -14,6 +26,8 @@ MorningStar AI 是一套以第一性原理為核心的結構化推理框架，�
 ---
 
 ## 關於我｜About
+
+**Founder & Originator of MorningStar AI · Originator of the MorningStar First-Principles Framework · Initiator of MorningStar Skill**
 
 我是陳晨星（MorningStarKaLis），MorningStar 晨星理論的原創提出者、MorningStar Skill 的發起人，以及 MorningStar AI 專案的創作者。
 
@@ -114,6 +128,14 @@ Google Play Books 公開商品頁於 **2026-12-14** 核對，頁面顯示電子�
 
 ## 獨立音樂｜Independent Music
 
+### 《人性的病態》｜The Pathologies of Human Nature
+
+Taiwan KaLis · 華語饒舌 · Mandarin rap
+
+- **2026-12-24**　[官方音樂 MV · Official Music Video](https://www.youtube.com/watch?v=lYwv76k7x_M)
+- **2026-12-21**　[官方歌詞影片 · Official Lyric Video](https://www.youtube.com/watch?v=L_YF2zRfZLc)
+- **2026-12-19**　[收聽單曲 · Spotify](https://open.spotify.com/track/3uiK9dOWOGqrwJdhSsnuYz)
+
 ### Fast Lane Taiwan
 
 **Fast Lane Taiwan** is my independent music release, listed as globally released on **November 30, 2026**, based on creator-provided information.
@@ -151,4 +173,5 @@ Google Play Books 公開商品頁於 **2026-12-14** 核對，頁面顯示電子�
 - **Media Kit:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/press/README.md
 - **Website Repository:** https://github.com/morningstarkalis/morningstar-ai-official-site
 - **GitHub:** https://github.com/morningstarkalis
+- **Taiwan KaLis:** [藝人官網 · Official Artist Website](https://kalistw-f2xw7qla.manus.space/) · [YouTube](https://www.youtube.com/@TaiwanKaLis)
 - **Music:** https://goto.ss/a/fast-lane-taiwan
