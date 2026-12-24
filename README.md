@@ -2,6 +2,7 @@
 
 我是陳晨星。我用第一性原理追問習以為常的事，把問題寫成書、做成 MorningStar AI 的推理工具，也用 **Taiwan KaLis** 這個名字把它們唱出來。
 
+<!-- kalis:featured:start -->
 ## [▶ 《人性的病態》官方音樂 MV](https://www.youtube.com/watch?v=lYwv76k7x_M)
 
 **「到底是誰教你把服從叫作希望？」**
@@ -9,6 +10,7 @@
 [![點擊播放 Taiwan KaLis《人性的病態》官方音樂 MV](https://i.ytimg.com/vi/lYwv76k7x_M/hqdefault.jpg)](https://www.youtube.com/watch?v=lYwv76k7x_M)
 
 **[觀看正式 MV · 03:27](https://www.youtube.com/watch?v=lYwv76k7x_M)**　·　[觀看歌詞影片](https://www.youtube.com/watch?v=L_YF2zRfZLc)　·　[Taiwan KaLis 藝人官網](https://kalistw-f2xw7qla.manus.space/)
+<!-- kalis:featured:end -->
 
 ## MorningStar AI
 
@@ -127,6 +129,19 @@ Google Play Books 公開商品頁於 **2026-12-14** 核對，頁面顯示電子�
 - [出版狀態核對紀錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/BOOK-PUBLICATION-STATUS.md)
 
 ## 獨立音樂｜Independent Music
+
+<!-- kalis:music:start -->
+### 正式單曲｜Singles
+
+| 作品 | 發行日 | 收聽 |
+| --- | --- | --- |
+| 人性的病態 · The Pathologies of Human Nature | 2026-12-19 | [Spotify](https://open.spotify.com/track/3uiK9dOWOGqrwJdhSsnuYz) · [Apple Music](https://music.apple.com/us/album/%E4%BA%BA%E6%80%A7%E7%9A%84%E7%97%85%E6%85%8B-single/6845484682) · [YouTube Music](https://music.youtube.com/watch?v=8PeWz5gpkes) |
+| MK Just on My name · MK 只是我的名字 | 2026-12-19 | [Spotify](https://open.spotify.com/album/2qDBgU9j9e38KMHm6rGmXR) · [Apple Music](https://music.apple.com/album/6845480711) · [YouTube Music](https://music.youtube.com/playlist?list=OLAK5uy_niqKNTW_14AFmKIIh_gVJKMYKXMM-I84A) |
+| Tokyo First Principles Drift · 東京第一原則漂移 | 2026-12-19 | [Spotify](https://open.spotify.com/album/0ws1hKt5IVIqJdz5KImO0B) · [Apple Music](https://music.apple.com/album/6845474447) · [YouTube Music](https://music.youtube.com/playlist?list=OLAK5uy_mBaOiJEeSG03MpBRSnF4X-SxtCNYbARk8) |
+| Fast Lane Taiwan | 2026-11-30 | [Spotify](https://open.spotify.com/album/4487WtsIal6LzN3ZUoyICv) · [Apple Music](https://music.apple.com/album/6836258171) · [YouTube Music](https://music.youtube.com/playlist?list=OLAK5uy_mY-2TH0FctlSKl_vU_8pPfMoeSK4wBoEc) |
+
+[藝人官網](https://kalistw-f2xw7qla.manus.space/) · [官方 YouTube 頻道](https://www.youtube.com/@TaiwanKaLis)
+<!-- kalis:music:end -->
 
 ### 《人性的病態》｜The Pathologies of Human Nature
 
