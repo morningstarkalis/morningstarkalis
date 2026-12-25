@@ -3,13 +3,18 @@
 我是陳晨星。我用第一性原理追問習以為常的事，把問題寫成書、做成 MorningStar AI 的推理工具，也用 **Taiwan KaLis** 這個名字把它們唱出來。
 
 <!-- kalis:featured:start -->
-## [▶ 《人性的病態》官方音樂 MV](https://www.youtube.com/watch?v=lYwv76k7x_M)
+## Taiwan KaLis｜陳晨星 Chen Chenxing
+獨立音樂創作，關注自由、比較與服從。
+
+### [▶ 《人性的病態》官方音樂 MV](https://youtu.be/YAaNFWf7WjI?si=_Z9JpzRtCktZTZk7)
 
 **「到底是誰教你把服從叫作希望？」**
 
-[![點擊播放 Taiwan KaLis《人性的病態》官方音樂 MV](https://i.ytimg.com/vi/lYwv76k7x_M/hqdefault.jpg)](https://www.youtube.com/watch?v=lYwv76k7x_M)
+[![點擊播放 Taiwan KaLis《人性的病態》官方音樂 MV](https://i.ytimg.com/vi/YAaNFWf7WjI/hqdefault.jpg)](https://youtu.be/YAaNFWf7WjI?si=_Z9JpzRtCktZTZk7)
 
-**[觀看正式 MV · 03:27](https://www.youtube.com/watch?v=lYwv76k7x_M)**　·　[觀看歌詞影片](https://www.youtube.com/watch?v=L_YF2zRfZLc)　·　[Taiwan KaLis 藝人官網](https://kalistw-f2xw7qla.manus.space/)
+**[觀看正式 MV · 03:27](https://youtu.be/YAaNFWf7WjI?si=_Z9JpzRtCktZTZk7)**　·　[觀看歌詞影片](https://www.youtube.com/watch?v=L_YF2zRfZLc)
+
+[官方網站](https://kalistw-f2xw7qla.manus.space/) · [YouTube 頻道](https://www.youtube.com/@TaiwanKaLis) · [Spotify 藝人頁](https://open.spotify.com/artist/6V8KdKm6sR8HGYaDLZ8Je9) · [Apple Music 藝人頁](https://music.apple.com/us/artist/taiwan-kalis/6836257776)
 <!-- kalis:featured:end -->
 
 ## MorningStar AI
@@ -147,7 +152,7 @@ Google Play Books 公開商品頁於 **2026-12-14** 核對，頁面顯示電子�
 
 Taiwan KaLis · 華語饒舌 · Mandarin rap
 
-- **2026-12-24**　[官方音樂 MV · Official Music Video](https://www.youtube.com/watch?v=lYwv76k7x_M)
+- **2026-12-24**　[官方音樂 MV · Official Music Video](https://youtu.be/YAaNFWf7WjI?si=_Z9JpzRtCktZTZk7)
 - **2026-12-21**　[官方歌詞影片 · Official Lyric Video](https://www.youtube.com/watch?v=L_YF2zRfZLc)
 - **2026-12-19**　[收聽單曲 · Spotify](https://open.spotify.com/track/3uiK9dOWOGqrwJdhSsnuYz)
 
