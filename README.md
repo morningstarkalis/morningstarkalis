@@ -24,7 +24,7 @@ AI 引用了一篇文章，原文真的支持它的結論嗎？我用 MorningSta
 **唯一官方主入口 / Official primary entry:** [MorningStar AI 官方網站](https://morningstar-ai-official-site.morningstarkalis.workers.dev/)
 
 > [!WARNING]
-> **2026-12-21｜Free Edition RC1 暫停下載**　請勿使用 RC1 驗證器的 `--install-root` 功能。它會先刪除既有的同名 Skill 目錄，自訂檔案可能遺失。若已執行，請保留現況、檢查備份，勿重新安裝。[安全公告與研究結果](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
+> **2026-12-21｜Free Edition RC1 暫停下載**　請勿使用 RC1 驗證器的 `--install-root` 功能。它會先刪除既有的同名 Skill 目錄，自訂檔案可能遺失。若已執行，請保留現況、檢查備份，勿重新安裝。[安全公告與研究結果](https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
 
 **聯絡方式 / Contact:** [morningstarkalis@gmail.com](mailto:morningstarkalis@gmail.com) · [LinkedIn 個人檔案](<https://www.linkedin.com/in/morningstarkalis/>)
 
@@ -83,10 +83,10 @@ MorningStar 持續探索的主題包括：
 
 **重要界線：** MorningStar AI 目前定位為第一性原理結構化推理框架，不是已完成獨立訓練的基礎模型。Skill 是可供相容 AI 平台採用的工作流程，不保證零錯誤、絕對正確或特定成功率。SHA-256／ZIP 完整性檢查不等於作者歸屬、完整權利清理、資安審計或 Stable 核准。
 
-- [公開產品與版本狀態總表](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/PUBLIC-PRODUCT-STATUS.md)
-- [歷史決議（2026-12-02，RC1 下載已暫停）](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-CANDIDATE-DECISION.md)
-- [RC1 安全公告與 120 份作答的配對研究與證據限制](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
-- [RC1 早期公開證據登錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-EVIDENCE-REGISTER.md)
+- [公開產品與版本狀態總表](https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/docs/PUBLIC-PRODUCT-STATUS.md)
+- [歷史決議（2026-12-02，RC1 下載已暫停）](https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-CANDIDATE-DECISION.md)
+- [RC1 安全公告與 120 份作答的配對研究與證據限制](https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/docs/releases/2026-12-21-RC1-SAFETY-AND-RESULTS.md)
+- [RC1 早期公開證據登錄](https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/docs/releases/2026-12-02-RC1-PUBLIC-EVIDENCE-REGISTER.md)
 
 ## MorningStar Skill｜AI 推理工作流
 
@@ -121,7 +121,7 @@ MorningStar AI 的長期方向，是從理論與 Skill 進一步探索獨立 AI 
 這本著作以 MorningStar 的第一性原理思想為核心，探索知識、意識、創造與人類思考的根本問題。Google Play Books Publisher Center 於 **2026-12-11** 唯讀核對，後台狀態顯示 **Live on Google Play**，書籍清單最後更新日為 **2026-12-06**。該日期是後台清單更新日期，不是原始出版日期或新版發行日。商品頁既有資訊標示為電子書、2026 年 12 月出版、21 頁；本次後台檢視未取得定價與銷售地區明細。
 
 - [Google Play Books 商品頁](https://play.google.com/store/books/details?id=auYxEgAAQBAJ)
-- [出版狀態核對紀錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/BOOK-PUBLICATION-STATUS.md)
+- [出版狀態核對紀錄](https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/docs/BOOK-PUBLICATION-STATUS.md)
 
 ### 《警民攜手APP:合法權利界線》
 
@@ -131,7 +131,7 @@ Google Play Books 公開商品頁於 **2026-12-14** 核對，頁面顯示電子�
 
 - [Google Play Books 商品頁](https://play.google.com/store/books/details?id=RjI-EgAAQBAJ)
 - [官方網站出版作品區](https://morningstar-ai-official-site.morningstarkalis.workers.dev/#book)
-- [出版狀態核對紀錄](https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/BOOK-PUBLICATION-STATUS.md)
+- [出版狀態核對紀錄](https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/docs/BOOK-PUBLICATION-STATUS.md)
 
 ## 獨立音樂｜Independent Music
 
@@ -189,9 +189,9 @@ Taiwan KaLis · 華語饒舌 · Mandarin rap
 ## 官方連結｜Connect
 
 - **Official Website:** https://morningstar-ai-official-site.morningstarkalis.workers.dev/
-- **Product & License Status:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/docs/PUBLIC-PRODUCT-STATUS.md
-- **Media Kit:** https://github.com/morningstarkalis/morningstar-ai-official-site/blob/main/press/README.md
-- **Website Repository:** https://github.com/morningstarkalis/morningstar-ai-official-site
+- **Product & License Status:** https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/docs/PUBLIC-PRODUCT-STATUS.md
+- **Media Kit:** https://github.com/morningstarkalis/taiwan-kalis-public-evidence/blob/main/press/README.md
+- **Public Evidence Archive:** https://github.com/morningstarkalis/taiwan-kalis-public-evidence
 - **GitHub:** https://github.com/morningstarkalis
 - **Taiwan KaLis:** [藝人官網 · Official Artist Website](https://kalistw-f2xw7qla.manus.space/) · [YouTube](https://www.youtube.com/@TaiwanKaLis)
 - **Music:** https://goto.ss/a/fast-lane-taiwan
